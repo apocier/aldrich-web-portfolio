@@ -2,7 +2,7 @@
 
 The original multi-page HTML, CSS, and JavaScript portfolio recreated as a React + Vite + Tailwind single-page application. It retains the Columbina background and soundtrack, profile, skills, projects, and contact details.
 
-## Run locally
+## To Run locally
 
 ```sh
 npm install
