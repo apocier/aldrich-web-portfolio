@@ -126,6 +126,14 @@ export const projects = [
     href: 'https://www.facebook.com/profile.php?id=61586298466437',
     link: 'View Repair Work on Facebook',
   },
+  {
+    title: 'Hatid - Ang Iyong Last-Mile Commute Companion',
+    category: 'Web',
+    description: 'A web project focused on helping with the last-mile commute.',
+    tags: ['Web App', 'Last-Mile Commute'],
+    href: 'https://apocier.github.io/hatid-angiyonglastmilehelper/',
+    link: 'Open Hatid',
+  },
 ]
 
 export const projectCategories = ['All', 'Web', 'WebProg', 'Systems', 'Repairs']
